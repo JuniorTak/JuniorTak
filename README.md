@@ -1,8 +1,19 @@
-- 👋 Hi, I’m Hyppolite T. @JuniorTak
-- 👀 I’m interested in programming, web languages, and technologies: PHP, JavaScript, TypeScript, APIs, and databases
-- 🌱 I’m currently learning backend development, WordPress plugin development, and frameworks like Laravel and Express/Node.js
-- 💞️ I’m looking to collaborate on exciting backend and WordPress projects
-- 📫 How to reach me Email: [hyppolitak@gmail.com](mailto:hyppolitak@gmail.com) Cell: +237 674793925
+👋 Hi, I'm Hyppolite T. (@JuniorTak), a Software Engineering graduate with experience in web development, technical support, and application troubleshooting.
+
+💻 Areas of interest: Application Support, Technical Support Engineering, WordPress & WooCommerce, web technologies, API integrations, and database management.
+
+🌱 Currently exploring: WordPress plugin development, PHP, JavaScript / TypeScript, REST APIs, backend development, and business application implementation.
+
+🛠️ Technical interests: Troubleshooting web applications, resolving WordPress and WooCommerce issues, integrating third-party services, improving website functionality, and building practical software solutions.
+
+🤝 Open to collaborating on: WordPress/WooCommerce projects, technical support initiatives, API integrations, web application troubleshooting, and useful open-source tools.
+
+🌍 Languages: French 🇫🇷 | English 🇬🇧
+
+📫 Contact me:
+
+- Email: [hyppolitak@gmail.com](mailto:hyppolitak@gmail.com)
+- Phone: +237 674 793 925
  
 <!---
 JuniorTak/JuniorTak is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
